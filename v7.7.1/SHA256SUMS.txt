@@ -1,0 +1,2 @@
+fbe57d24ba21b090a7b5c7df11c9f83b8d290d0405245c1a7b77b5a938c570d8  InkWall-7.7.1-macOS-arm64.zip
+d0e42da1284d698040bb4d0c4ad5ed8bd0d318c9b5f7aaa7cae4e360be8806c5  InkWall-7.7.1-source.zip
